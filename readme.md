@@ -1,26 +1,4 @@
-# Skadi
-> ### 为斯卡蒂献上心脏！
-<div align="center">
-   	<img width="400" src="https://user-images.githubusercontent.com/7535224/184509028-c6ef14aa-95dc-412f-989d-a2ac524bf277.jpg" alt="Skadi">
-    </br>
-    <font size="-6" color="#707070">
-        图片作者:[z喵](图片版权归图片作者所有)
-	</font></br>
-因为本repo的作者是个蒂厨所以就用蒂蒂图啦（叉腰</br>
-</div>
-
-
------
-
-本项目的名字来源于 [明日方舟](https://ak.hypergryph.com/) 的角色 [斯卡蒂](https://zh.moegirl.org.cn/%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9F:%E6%96%AF%E5%8D%A1%E8%92%82)~~老婆！老婆！~~
-
-~~但是这个机器人的功能其实和[明日方舟](https://ak.hypergryph.com/)没啥关系~~
-
-但是 ~~这个人要开始发癫了~~ 蒂蒂！老婆！
-
-## 简介
-
-没有什么好说的，蒂蒂就是我的老婆！
+> 停止维护
 
 ## 功能概览
 
